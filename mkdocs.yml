@@ -3,6 +3,10 @@
 site_name: AdGuard Home на Xiaomi BE7000
 site_description: Инженерное руководство по развёртыванию, настройке и эксплуатации на штатной прошивке Xiaomi BE7000.
 site_url: !ENV [SITE_URL, '']
+site_author: Мизикин Владислав
+repo_url: https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home
+repo_name: VladislavMizikin/xiaomi-be7000-adguard-home
+copyright: '© 2026 Мизикин Владислав. Материалы: <a href="https://creativecommons.org/licenses/by/4.0/deed.ru">CC BY 4.0</a>.'
 docs_dir: docs
 site_dir: site
 use_directory_urls: true
@@ -90,3 +94,5 @@ nav:
   - Справочные материалы:
       - История редакций: changelog.md
       - Источники: references.md
+      - Авторство и лицензия: license.md
+      - Участие в проекте: contributing.md
