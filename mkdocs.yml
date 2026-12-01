@@ -1,11 +1,11 @@
 # Конфигурация сайта инженерного руководства.
 # Исходные страницы находятся только в docs/.
 site_name: AdGuard Home на Xiaomi BE7000
-site_description: Инженерное руководство по развёртыванию, настройке и эксплуатации на штатной прошивке Xiaomi BE7000.
+site_description: Установка и настройка AdGuard Home на Xiaomi BE7000 со штатной прошивкой — Docker, macvlan, bridge, DNS-фильтрация, диагностика и восстановление.
 site_url: !ENV [SITE_URL, '']
 site_author: Мизикин Владислав
-repo_url: https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home
-repo_name: VladislavMizikin/xiaomi-be7000-adguard-home
+repo_url: https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home
+repo_name: mizikin-manuals/xiaomi-be7000-adguard-home
 copyright: '© 2026 Мизикин Владислав. Материалы: <a href="https://creativecommons.org/licenses/by/4.0/deed.ru">CC BY 4.0</a>.'
 docs_dir: docs
 site_dir: site

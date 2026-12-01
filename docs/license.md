@@ -7,9 +7,9 @@
 **Мизикин Владислав** — автор и сопровождающий инженерного руководства, организатор практических испытаний описанной конфигурации.
 
 - [Профиль автора на GitHub](https://github.com/VladislavMizikin).
-- [Исходный репозиторий](https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home).
-- [Сайт руководства](https://vladislavmizikin.github.io/xiaomi-be7000-adguard-home/) (после публикации).
-- [История редакций](changelog.md) и [выпуски](https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home/releases).
+- [Исходный репозиторий](https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home).
+- [Сайт руководства](https://mizikin-manuals.github.io/xiaomi-be7000-adguard-home/).
+- [История редакций](changelog.md) и [выпуски](https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home/releases).
 
 © 2026 Мизикин Владислав. Руководство является независимой документацией; оно не выпущено и не одобрено Xiaomi или AdGuard.
 
@@ -21,13 +21,13 @@
 
 - [Краткое описание лицензии на русском языке](https://creativecommons.org/licenses/by/4.0/deed.ru).
 - [Юридический текст лицензии](https://creativecommons.org/licenses/by/4.0/legalcode).
-- [Полный текст в файле LICENSE репозитория](https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home/blob/main/LICENSE).
+- [Полный текст в файле LICENSE репозитория](https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home/blob/main/LICENSE).
 
 Это пояснение для читателя, а не новая редакция юридического текста. Применяются условия CC BY 4.0.
 
 ## Пример указания авторства
 
-> Мизикин Владислав. «AdGuard Home на Xiaomi BE7000 со штатной прошивкой». Редакция 0.3.0. Источник: [https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home](https://github.com/VladislavMizikin/xiaomi-be7000-adguard-home). Лицензия: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Изменения: не вносились.
+> Мизикин Владислав. «AdGuard Home на Xiaomi BE7000 со штатной прошивкой». Редакция 0.3.1. Источник: [https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home](https://github.com/mizikin-manuals/xiaomi-be7000-adguard-home). Лицензия: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Изменения: не вносились.
 
 Для переработанного материала укажите фактические изменения и редакцию, на которой он основан.
 
