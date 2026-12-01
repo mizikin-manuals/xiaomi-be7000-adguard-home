@@ -1,0 +1,12 @@
+# Локальная среда Python и результаты сборки документации
+/.venv/
+/site/
+/.cache/
+__pycache__/
+*.pyc
+
+# Локальные файлы редакторов и ОС
+/.idea/
+/.vscode/
+Thumbs.db
+.DS_Store

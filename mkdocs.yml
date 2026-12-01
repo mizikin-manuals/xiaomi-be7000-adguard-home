@@ -1,0 +1,92 @@
+# Конфигурация сайта инженерного руководства.
+# Исходные страницы находятся только в docs/.
+site_name: AdGuard Home на Xiaomi BE7000
+site_description: Инженерное руководство по развёртыванию, настройке и эксплуатации на штатной прошивке Xiaomi BE7000.
+site_url: !ENV [SITE_URL, '']
+docs_dir: docs
+site_dir: site
+use_directory_urls: true
+strict: true
+
+# Относительные ссылки остаются рабочими и в интерфейсе GitHub.
+validation:
+  nav:
+    omitted_files: warn
+    not_found: warn
+  links:
+    not_found: warn
+    anchors: warn
+    absolute_links: warn
+    unrecognized_links: warn
+
+theme:
+  name: material
+  language: ru
+  # Системные шрифты: не требуется загрузка Google Fonts.
+  font: false
+  palette:
+    - scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Переключить на тёмную тему
+    - scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Переключить на светлую тему
+  icon:
+    logo: material/book-open-variant
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: [ru, en]
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+nav:
+  - Главная: index.md
+  - Подготовка:
+      - 01. Требования и исходные параметры: 01-requirements.md
+      - 02. Сетевая архитектура: 02-architecture.md
+      - 03. Docker и накопитель: 03-docker.md
+  - Развёртывание:
+      - 04. Создание контейнера: 04-installation.md
+      - 05. Подключение к локальной сети: 05-network.md
+      - 06. Настройка DHCP: 06-dhcp.md
+  - Настройка:
+      - 07. DNS и безопасность: 07-dns-settings.md
+      - 08. Фильтры рекламы и угроз: 08-filters.md
+      - 09. Имена клиентов: 09-client-identification.md
+      - 10. Выделенная сеть IoT: 10-iot.md
+      - 11. Ограничения AdGuard VPN: 11-vpn-limitations.md
+  - Эксплуатация:
+      - 12. Эксплуатация и диагностика: 12-maintenance.md
+      - 13. Резервное копирование и восстановление: 13-backup-restore.md
+      - 14. Результаты испытаний: 14-test-results.md
+  - Справочные материалы:
+      - История редакций: changelog.md
+      - Источники: references.md

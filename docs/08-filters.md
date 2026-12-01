@@ -1,6 +1,6 @@
 # 08. Фильтры рекламы и угроз
 
-[К оглавлению](../README.md) · [Назад: DNS](07-dns-settings.md) · [Далее: имена клиентов](09-client-identification.md)
+[К оглавлению](index.md) · [Назад: DNS](07-dns-settings.md) · [Далее: имена клиентов](09-client-identification.md)
 
 ## Принцип выбора
 
@@ -37,7 +37,8 @@ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt
 
 Проверьте актуальный URL в [репозитории HaGeZi](https://github.com/hagezi/dns-blocklists) перед применением. `@latest` здесь относится к обновляемым данным фильтра, а не к Docker-образу. Правила намеренно не копируются в данный репозиторий; их загрузкой управляет AdGuard Home.
 
-> [!WARNING]
+> **Предупреждение.**
+>
 > Встроенный каталог может содержать полноразмерный `HaGeZi's Threat Intelligence Feeds`, а не Mini. Не выбирайте его по похожему имени. Проверьте URL и число правил после загрузки.
 
 Автор HaGeZi в [пояснениях к спискам](https://github.com/hagezi/dns-blocklists/blob/main/FAQ.md) указывает для AdGuard Home минимум 2 ГБ RAM для Full и 1 ГБ для Medium. На испытанном маршрутизаторе оба варианта не соответствуют этим ориентирам. Mini меньше и охватывает меньший набор угроз; это осознанный компромисс. Его пригодность определяется измерениями на конкретном устройстве.

@@ -1,6 +1,6 @@
 # 06. Подключение домашней сети через DHCP Xiaomi
 
-[К оглавлению](../README.md) · [Назад: сеть](05-network.md) · [Далее: DNS](07-dns-settings.md)
+[К оглавлению](index.md) · [Назад: сеть](05-network.md) · [Далее: DNS](07-dns-settings.md)
 
 ## Условия перехода
 

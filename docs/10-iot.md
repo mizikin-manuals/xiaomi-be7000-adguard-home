@@ -1,6 +1,6 @@
 # 10. Выделенная сеть Wi-Fi IoT
 
-[К оглавлению](../README.md) · [Назад: имена клиентов](09-client-identification.md) · [Далее: VPN](11-vpn-limitations.md)
+[К оглавлению](index.md) · [Назад: имена клиентов](09-client-identification.md) · [Далее: VPN](11-vpn-limitations.md)
 
 ## Зачем проводилось исследование
 
